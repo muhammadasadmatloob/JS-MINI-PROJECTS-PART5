@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cute Todo — Zentee Mini App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <main class="card">
+      <header class="app-head">
+        <div class="logo">Z</div>
+        <div>
+          <h1>My Cute Todos</h1>
+          <p class="lead">Add small, friendly tasks — we remember them for you ✨</p>
+        </div>
+      </header>
+
+      <!-- INPUT -->
+      <section class="add-box" style="margin-top:18px">
+        <input id="todo-input" type="text" placeholder="What would you like to do? e.g. Buy milk" maxlength="120" />
+        <button id="add-btn" class="btn" type="button">Add</button>
+      </section>
+
+      <!-- LIST -->
+      <section id="tasks" class="tasks" aria-live="polite"></section>
+
+      <!-- EMPTY STATE -->
+      <div id="empty" class="empty">
+        <div class="big">🫶</div>
+        <strong>No tasks yet.</strong>
+        <div style="margin-top:8px">Add something cute to get started.</div>
+      </div>
+
+      <footer class="tip">Tip: tap the box to mark done • long-press to delete</footer>
+    </main>
+
+    <!-- SIDE PANEL -->
+    <aside class="card side">
+      <div>
+        <h3>Today</h3>
+        <div class="stats">
+          <div class="stat"><div class="s-label">Total</div><div id="stat-total" class="s-value">0</div></div>
+          <div class="stat"><div class="s-label">Completed</div><div id="stat-done" class="s-value">0</div></div>
+          <div class="stat"><div class="s-label">Remaining</div><div id="stat-left" class="s-value">0</div></div>
+        </div>
+      </div>
+
+      <div class="quick">
+        <h4>Quick actions</h4>
+        <div class="quick-btns">
+          <button id="clear-done" class="icon-btn">🧽</button>
+          <button id="clear-all" class="icon-btn">🗑️</button>
+          <button id="sort-btn" class="icon-btn">↕️</button>
+        </div>
+      </div>
+
+      <div class="settings">
+        <h4>Settings</h4>
+        <label class="compact-row"><input id="compact" type="checkbox" /> Compact list</label>
+      </div>
+
+      <footer class="saved">Saved locally • Works offline</footer>
+    </aside>
+  </div>
+
+  <!-- IMPORTANT: Fixes your entire app -->
+  <script src="script.js" defer></script>
+</body>
+</html>
